@@ -1,0 +1,41 @@
+.statistics {
+  width: 300px;
+  margin: 30px auto;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.title {
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+.stat-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.stat-list .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  padding: 12px 5px;
+  color: white;
+  background-color: #6c8ebf;
+}
+
+.label {
+  font-size: 13px;
+}
+
+.percentage {
+  font-size: 18px;
+  font-weight: bold;
+}
